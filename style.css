@@ -21,6 +21,7 @@ body {
     border-top-left-radius: 15px;
     border-bottom-left-radius: 15px;
     overflow: hidden;
+    box-shadow: 3px 3px 5px hsl(212, 23%, 69%);
 }
 
 .article-img img {
@@ -38,6 +39,7 @@ body {
     padding: 2rem;
     border-top-right-radius: 15px;
     border-bottom-right-radius: 15px;
+    box-shadow: 3px 3px 5px hsl(212, 23%, 69%);
 }
 
 .article-card h2 {
@@ -191,6 +193,6 @@ body {
     }
 
     .profile img {
-       max-width: 45px;
+        max-width: 45px;
     }
 }
